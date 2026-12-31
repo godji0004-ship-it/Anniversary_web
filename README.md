@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎀 Sweetest Birthday Gift
+# 🎀 Sweetest Anniversary Gift
 
 <p align="center">
   <strong>A pastel retro OS &amp; kawaii Mochi Bunny interactive birthday surprise web application crafted with pure HTML5, CSS3, and Vanilla JavaScript.</strong>
